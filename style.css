@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #050d0a;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    background-color: #0a1a14;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #1a3a2e;
+    text-align: center;
+    width: 350px; /* Largura fixa para não bagunçar */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+h1 { margin-bottom: 20px; font-size: 2rem; }
+
+.choices {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.choice-btn {
+    background: #11261f;
+    border: 2px solid #1a3a2e;
+    font-size: 2.5rem;
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90px;
+}
+
+.choice-btn:hover {
+    border-color: #00ff6a;
+    transform: translateY(-5px);
+}
+
+.versus {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.vs-text { color: #00ff6a; font-size: 1.2rem; }
+
+#result-text { font-weight: bold; margin-bottom: 5px; }
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #07130e;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+.score-item p { font-size: 0.8rem; color: #888; }
+.score-item span { font-size: 2.5rem; font-weight: bold; color: #00ff6a; }
+
+#reset-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #1a3a2e;
+    color: #666;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reset-btn:hover { background: #1a3a2e; color: white; }
+body {
+    /* Impede o "puxar para atualizar" no celular */
+    overscroll-behavior-y: contain; 
+    /* Impede selecionar o texto dos botões */
+    user-select: none;
+    -webkit-user-select: none;
+    /* Remove o atraso de clique no mobile */
+    touch-action: manipulation;
+}

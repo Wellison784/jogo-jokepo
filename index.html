@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokenpo Moderno</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Jokenpo</h1>
+
+        <div class="choices">
+            <button class="choice-btn" onclick="play('pedra')">✊</button>
+            <button class="choice-btn" onclick="play('papel')">✋</button>
+            <button class="choice-btn" onclick="play('tesoura')">✌️</button>
+        </div>
+
+        <div class="battle-area">
+            <div class="versus">
+                <span id="user-pick">-</span>
+                <span class="vs-text">vs</span>
+                <span id="com-pick">-</span>
+            </div>
+            <p id="result-text">Escolha uma opção!</p>
+            <p class="round-count">Round: <span id="round">0</span></p>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score-item">
+                <p>VOCÊ</p>
+                <span id="user-score">0</span>
+            </div>
+            <span class="vs-label">vs</span>
+            <div class="score-item">
+                <p>MÁQUINA</p>
+                <span id="com-score">0</span>
+            </div>
+        </div>
+
+        <button id="reset-btn">Resetar Pontuação</button>
+    </div>
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js')
+      .then(() => console.log("PWA Registrado com sucesso!"))
+      .catch(err => console.log("Erro ao registrar PWA:", err));
+  }
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
